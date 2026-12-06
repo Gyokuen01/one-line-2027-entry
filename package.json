@@ -1,0 +1,1 @@
+{"description":"One Line, 2027 — a single bold sentence predicting Bitcoin and gold in 2027. make.fun entry.","engines":{"node":">=22.6"},"license":"MIT","main":"main.ts","name":"one-line-2027-entry","private":true,"scripts":{"start":"node main.ts","test":"node main.ts && node --check main.ts"},"type":"module","version":"1.0.0"}
